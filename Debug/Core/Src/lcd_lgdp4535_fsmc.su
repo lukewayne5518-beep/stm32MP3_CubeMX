@@ -1,0 +1,15 @@
+../Core/Src/lcd_lgdp4535_fsmc.c:72:13:LCD_WriteCommand	16	static
+../Core/Src/lcd_lgdp4535_fsmc.c:77:13:LCD_WriteData	16	static
+../Core/Src/lcd_lgdp4535_fsmc.c:82:13:LCD_WriteReg	16	static
+../Core/Src/lcd_lgdp4535_fsmc.c:88:13:LCD_Reset	8	static
+../Core/Src/lcd_lgdp4535_fsmc.c:98:13:LCD_ApplyRotation	16	static
+../Core/Src/lcd_lgdp4535_fsmc.c:141:6:LCD_SetBacklight	24	static
+../Core/Src/lcd_lgdp4535_fsmc.c:152:6:LCD_SetRotation	16	static
+../Core/Src/lcd_lgdp4535_fsmc.c:158:6:LCD_SetWindow	24	static
+../Core/Src/lcd_lgdp4535_fsmc.c:182:6:LCD_DrawPixel	16	static
+../Core/Src/lcd_lgdp4535_fsmc.c:193:6:LCD_Fill	24	static
+../Core/Src/lcd_lgdp4535_fsmc.c:204:6:LCD_FillRect	32	static
+../Core/Src/lcd_lgdp4535_fsmc.c:230:6:LCD_DrawChar	32	static
+../Core/Src/lcd_lgdp4535_fsmc.c:264:6:LCD_DrawString	48	static
+../Core/Src/lcd_lgdp4535_fsmc.c:301:6:LCD_Init	8	static
+../Core/Src/lcd_lgdp4535_fsmc.c:355:6:LCD_TestPattern	32	static

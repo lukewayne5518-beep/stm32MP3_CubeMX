@@ -1,0 +1,13 @@
+../Core/Src/lcd_ili9341_fsmc.c:21:13:LCD_WriteCommand	16	static
+../Core/Src/lcd_ili9341_fsmc.c:26:13:LCD_WriteData	16	static
+../Core/Src/lcd_ili9341_fsmc.c:31:13:LCD_WriteReg	16	static
+../Core/Src/lcd_ili9341_fsmc.c:37:13:LCD_Reset	8	static
+../Core/Src/lcd_ili9341_fsmc.c:47:13:LCD_ApplyRotation	16	static
+../Core/Src/lcd_ili9341_fsmc.c:90:6:LCD_SetBacklight	24	static
+../Core/Src/lcd_ili9341_fsmc.c:101:6:LCD_SetRotation	16	static
+../Core/Src/lcd_ili9341_fsmc.c:107:6:LCD_SetWindow	24	static
+../Core/Src/lcd_ili9341_fsmc.c:131:6:LCD_DrawPixel	16	static
+../Core/Src/lcd_ili9341_fsmc.c:142:6:LCD_Fill	24	static
+../Core/Src/lcd_ili9341_fsmc.c:153:6:LCD_FillRect	32	static
+../Core/Src/lcd_ili9341_fsmc.c:179:6:LCD_Init	8	static
+../Core/Src/lcd_ili9341_fsmc.c:233:6:LCD_TestPattern	32	static
